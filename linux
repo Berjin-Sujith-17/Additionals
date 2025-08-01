@@ -1,0 +1,45 @@
+linux-basics-masterclass/
+│
+├── commands-reference.md     # Notes from each chapter
+├── practice-scripts/         # Your shell scripts
+│   ├── greet.sh
+│   ├── backup.sh
+│   └── cron_example.sh
+├── linux-cheatsheet.pdf      # You can convert your summary notes into PDF
+└── README.md
+
+
+# 🐧 Linux Basics Masterclass – Notes & Practice
+
+This repository contains my notes and hands-on practice from the **Linux Masterclass (4.1 hours)** by [Data Engineering Tamil]
+(https://www.youtube.com/@DataEngineeringTamil). It covers everything from basic commands to scripting, cron jobs, file permissions, SSH, and more.
+
+## 📚 Topics Covered
+
+- Introduction to Linux & Distros
+- Basic Shell Commands
+- File System Navigation
+- Process Management
+- File Permissions & Ownership
+- Shell Scripting
+- Cron Jobs
+- Remote Access (SSH, SCP)
+- Package Management (apt-get)
+- Useful Tools: grep, find, awk, sort, etc.
+
+## 📂 Folder Structure
+
+- `commands-reference.md`: All my command explanations and notes.
+- `practice-scripts/`: Shell scripts I practiced and tested.
+- `linux-cheatsheet.pdf`: Quick-reference sheet for revision.
+
+## 📽️ Course Source
+
+This content is based on:  
+[🔗 Linux Masterclass - Data Engineering Tamil](https://www.youtube.com/watch?v=H9YSEoPiO_8)
+
+---
+
+🎓 Special thanks to Gowtham SB for such a clear and beginner-friendly Linux course.
+
+Feel free to fork or clone this repo and try the scripts yourself! 🧪
